@@ -1,11 +1,20 @@
 {
-  "generated": "2026-11-28T09:01:18-05:00",
-  "count": 66,
+  "generated": "2026-12-05T09:00:26-05:00",
+  "count": 67,
   "published": 52,
   "limit": 52,
   "channel": "Ciovacco Capital",
   "channel_url": "https://www.youtube.com/@ciovaccocapital",
   "summaries": [
+    {
+      "date": "2026-12-05",
+      "video_id": "dMwurVr8Xcg",
+      "title": "STOCKS: DO THE BULLS STILL HAVE AN ESCAPE HATCH?",
+      "url": "https://www.youtube.com/watch?v=dMwurVr8Xcg",
+      "sentiment": "BULLISH",
+      "reason": "Ciovacco sees the secular uptrend as intact and several signs of momentum dissipation and support, favoring patience over panic. The stance is qualified: short-term ranges, Friday weakness, and the coming Fed meeting leave room for further downside before confirmation.",
+      "summary": "• The November pullback remains painful, but price action is beginning to dissipate downward momentum; Nasdaq futures showed possible support, a short-term RSI divergence, and a range that should reveal whether buyers can stabilize the market.\n• Breadth was mixed rather than uniformly negative: several S&P sectors and equal-weight S&P finished positive for the week, while the equal-weight/value versus mega-cap growth leadership picture is shifting.\n• Long-term trend indicators remain constructive. The Nasdaq 100 is holding near its rising 100-week moving average, major trend measures have not shown the character change seen in 2000–01, and the global advance-decline line remains above a rising center line.\n• The S&P drawdown is still within normal secular-bull-market behavior. Multiple charts show potential support at retracements, prior resistance, rising trend lines, and pivot levels, although many rebounds are not yet convincing.\n• Tech and growth could continue to underperform even if the broader bull market survives; a broadening rally would be healthy, and any redeployment of cash need not return to those sectors.\n• The Fed meeting is the key near-term catalyst: a less-hawkish outlook could help stabilize markets, while hawkish guidance could trigger breakdowns. The conclusion is to stay patient, retain an open mind, and let price action determine whether the next move is buying or selling."
+    },
     {
       "date": "2026-11-28",
       "video_id": "cb875ccG42I",
@@ -464,15 +473,6 @@
       "reason": "Model vulnerability scores near 100 (vs 9.45 in 2001), three fresh signals with 100% historical one-year win rates (XLK breadth buy, VIX crash, Fed cut at highs), and an intact secular bull all point to double-digit 2026 gains. Only caveats are near-term support tests and unconfirmed rotation.",
       "summary": "• Bull thesis: secular bull market intact per monthly Bollinger bands — price above rising bands, in sharp contrast to the 1969-79 stagnation look.\n• Vulnerability score near 100 on Dec 5, 2025 (vs 9.45 in 2001 before another -35.9%): nearly all 489 model questions answered bullishly, so the market is not vulnerable to a large drawdown.\n• Rotation: tech (XLK vs S&P) remains an uptrend with rising bands, while small caps, healthcare and foreign stocks vs semis are still downtrends — too early to call it significant.\n• Signal 1 (Dean Christians): breadth composite buy signal for XLK; 20 signals since 1952, higher one year later in every case, average gain +37.7%.\n• Signal 2: fourth year of the current cyclical bull has historically averaged a 14.6% S&P gain.\n• Signal 3: VIX fell more than 40% in 10 trading days; the S&P was higher one year later in every case since 2013, average gain ~16%.\n• The Fed cut rates with the S&P near an all-time high; next-12-month returns positive in every historical case, average +14.2%.\n• Near term: Friday's 73-point decline is minor; support sits at 6,650-6,800, and a sustained move into that zone would raise bearish odds.\n• Conclusion: the door is open to double-digit 2026 gains; keep the primary goal of making money and navigate with a flexible, unbiased, open mind.",
       "url": "https://www.youtube.com/watch?v=V5KCbbLhIiQ"
-    },
-    {
-      "date": "2025-12-06",
-      "video_id": "LC0M6FOzMeo",
-      "title": "Will A 2026 Recession Derail The Bull Market?",
-      "url": "https://www.youtube.com/watch?v=LC0M6FOzMeo",
-      "sentiment": "BULLISH",
-      "reason": "The stocks-vs-bonds ratio and CCM volatility model scores show no resemblance to the 2000 or 2008 topping processes, and historical studies favor strong forward returns. Constructive, with a monitoring discipline around recession/inflation data rather than unhedged confidence.",
-      "summary": "• Asks whether a 2026 recession could derail the bull market, using the S&P 500 vs 30-year Treasury ratio and CCM's secular volatility model scores.\n• In 1999-2001 and 2006-2008 the ratio made discernible lower highs as the S&P peaked; by July 2001 and June 2008 the long-term trend was 'on the ropes' and the S&P lost another ~36% and ~48% respectively.\n• Those vulnerable looks were recognizable and actionable in real time — incremental defensive shifts matter because 'buy and hold works until it doesn't.'\n• The present-day chart (Dec 4, 2025) shows none of those topping characteristics; price and moving averages align with, not contradict, the base case.\n• Base case: a transformational productivity boom (AI, robotics, life sciences) inside a demographics-driven secular bull; a 2026 recession is a risk to monitor, not the forecast.\n• CCM model scores on Dec 5 are the polar opposite of July 2001 and June 2008 — no vulnerability readings in either direction.\n• XLK rose nine straight trading days; historically that has led to an average +16.99% next-year gain, higher 93% of the time.\n• In cases since the early 1970s where the S&P fell 10%+ intra-year yet finished positive, the next year averaged almost +19% (median +18.35%) with muted volatility.\n• The 2025 tariff drawdowns fit that pattern, so forward probabilities favor much better-than-expected outcomes.\n• Discipline: distinguish volatility to ignore from volatility to respect; if 2026 data drifts from the story, allocations get adjusted with an open mind."
     }
   ]
 }
