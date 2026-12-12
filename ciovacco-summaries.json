@@ -1,11 +1,20 @@
 {
-  "generated": "2026-12-05T09:00:26-05:00",
-  "count": 67,
+  "generated": "2026-12-12T09:01:41-05:00",
+  "count": 68,
   "published": 52,
   "limit": 52,
   "channel": "Ciovacco Capital",
   "channel_url": "https://www.youtube.com/@ciovaccocapital",
   "summaries": [
+    {
+      "date": "2026-12-12",
+      "video_id": "jeSnjkCFok4",
+      "title": "Fed’s Dot Plot Spooks Markets: How Bad Is It?",
+      "url": "https://www.youtube.com/watch?v=jeSnjkCFok4",
+      "sentiment": "BEARISH",
+      "reason": "Near-term price, breadth, volatility, and relative-strength evidence has deteriorated, prompting incremental defensive positioning. However, longer-term secular-bull indicators remain intact, so the stance is cautious rather than outright bearish about the long-term trend.",
+      "summary": "• The Fed’s dot plot implying roughly two to three 2027 hikes—more than markets expected—has worsened near-term risk sentiment; Friday’s oil drop barely changed rate expectations.\\n• The S&P 500 bounce failed to clear key hurdles, breadth weakened toward 50%, and the rebound remains below important levels including the 200-day average. The video sees a bearish breakdown/retest pattern, with a further closing low increasing concern.\\n• Many measures are deteriorating: VIX trend, growth-versus-value and tech-versus-equal-weight ratios, breadth/new lows, and several cloud and moving-average signals. These point to vulnerability and justify incremental defense.\\n• The counterweight is that the S&P’s roughly 11.6% closing drawdown—and even a move toward cited gap/support areas—can be normal in a secular bull. Longer-term trend evidence remains intact and differs from clear secular bear-market setups.\\n• Ciovacco says it has made 13 incremental defensive moves and recently took some SPYG profits, while retaining flexibility rather than trying to call a bottom. It frames the current posture as mitigation one, with mitigation two possible if evidence worsens.\\n• Bottom line: the short/intermediate-term evidence leans bearish and warrants measured risk reduction, but the video does not declare a secular bear market. Stay open to either further downside or eventual recovery and redeployment opportunities."
+    },
     {
       "date": "2026-12-05",
       "video_id": "dMwurVr8Xcg",
@@ -464,15 +473,6 @@
       "sentiment": "BULLISH",
       "reason": "Charts and flow signals argue against dumping the Mag 7 — the MGK/RSP ratio just broke out of a W base to a new all-time high, rotation-to-493 narratives are contradicted by the charts, and historical signals show the market higher a year later in nearly every case — while acknowledging a rollover remains possible.",
       "summary": "• Model scores after the Nov 17 down day showed no vulnerability to a major reversal; long-term trend strength still 100 — no damage to the secular bull.\n• MGK/RSP (Mag 7-heavy vs. equal weight) just broke out of a W base and printed a new all-time high in Q4 2025 — the opposite of the 2021 double-top that broke down bearishly in Q1 2022.\n• The ratio sits well above rising weekly moving averages with a strong-trend look; the 2020-2021 yellow/orange Trend Meter flags that preceded the 2022 peak are absent today.\n• RSP vs. MGK hasn't checked a single bullish cloud box — the 'dump the Mag 7, buy the 493' narrative is contradicted by the chart in front of them.\n• Rotation talk to banks/financials isn't backed either: XLF/XLK and RSP/XLK just made new all-time lows; equal weight and financials remain in long-term downtrends vs. tech.\n• Sentiment and flow signals are bullish: after similar setups XLK was higher a year later in most cases, hedge-fund-exposure signals were higher 100% of the time, and the high-beta signal showed a median +14.45%.\n• In a secular bull they'd rather do nothing and ride the long-term leaders than anticipate a rollover; a sustained break below 6650-6800 would change the calculus.\n• The AI story is a multi-year buildout (data centers are just the first layer, like electricity), supporting continued tech leadership."
-    },
-    {
-      "date": "2025-12-13",
-      "video_id": "V5KCbbLhIiQ",
-      "title": "Is The Door Open To Double Digit Gains In 2026?",
-      "sentiment": "VERY BULLISH",
-      "reason": "Model vulnerability scores near 100 (vs 9.45 in 2001), three fresh signals with 100% historical one-year win rates (XLK breadth buy, VIX crash, Fed cut at highs), and an intact secular bull all point to double-digit 2026 gains. Only caveats are near-term support tests and unconfirmed rotation.",
-      "summary": "• Bull thesis: secular bull market intact per monthly Bollinger bands — price above rising bands, in sharp contrast to the 1969-79 stagnation look.\n• Vulnerability score near 100 on Dec 5, 2025 (vs 9.45 in 2001 before another -35.9%): nearly all 489 model questions answered bullishly, so the market is not vulnerable to a large drawdown.\n• Rotation: tech (XLK vs S&P) remains an uptrend with rising bands, while small caps, healthcare and foreign stocks vs semis are still downtrends — too early to call it significant.\n• Signal 1 (Dean Christians): breadth composite buy signal for XLK; 20 signals since 1952, higher one year later in every case, average gain +37.7%.\n• Signal 2: fourth year of the current cyclical bull has historically averaged a 14.6% S&P gain.\n• Signal 3: VIX fell more than 40% in 10 trading days; the S&P was higher one year later in every case since 2013, average gain ~16%.\n• The Fed cut rates with the S&P near an all-time high; next-12-month returns positive in every historical case, average +14.2%.\n• Near term: Friday's 73-point decline is minor; support sits at 6,650-6,800, and a sustained move into that zone would raise bearish odds.\n• Conclusion: the door is open to double-digit 2026 gains; keep the primary goal of making money and navigate with a flexible, unbiased, open mind.",
-      "url": "https://www.youtube.com/watch?v=V5KCbbLhIiQ"
     }
   ]
 }
