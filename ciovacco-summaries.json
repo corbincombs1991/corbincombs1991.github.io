@@ -1,11 +1,20 @@
 {
-  "generated": "2026-12-12T09:01:41-05:00",
-  "count": 68,
+  "generated": "2026-12-19T09:01:47-05:00",
+  "count": 69,
   "published": 52,
   "limit": 52,
   "channel": "Ciovacco Capital",
   "channel_url": "https://www.youtube.com/@ciovaccocapital",
   "summaries": [
+    {
+      "date": "2026-12-19",
+      "video_id": "PxXje5liDiM",
+      "title": "Stocks: Making Sense Of Conflicting Signals",
+      "url": "https://www.youtube.com/watch?v=PxXje5liDiM",
+      "sentiment": "NEUTRAL",
+      "reason": "The video balances encouraging support tests and intact secular-bull measures against weak breadth, damaged short-term trends, overhead resistance, and potential for more downside. The presenter has raised cash but sees no confirmed major bear market, favoring patience and conditional risk management.",
+      "summary": "• The two-day rebound is encouraging, and major indexes have held plausible support, but the S&P 500 rally has not cleared declining trend lines or reclaimed key resistance; the host calls it ‘so far, so good’ while noting weak conviction.\n• Breadth is soft, not capitulation-level. Historical analogues allow another roughly 9–11% downside before a low, even though rare oversold readings have often preceded strong one- and two-year returns.\n• Tech, growth, semiconductors, Nvidia and QQQ are testing important retracement and anchored-VWAP support. Several have bounced, but deterioration in large-cap-growth breadth and lower highs mean the setups remain vulnerable.\n• Inflation and Fed policy are risks, but energy-versus-tech, materials, crude-relative-to-stocks and corporate-credit charts do not yet show the panic seen in 2022. Credit remains above its cited bull/bear boundary.\n• Long-term secular-bull measures remain intact, while short- and intermediate-term trends are damaged and key hurdles—including the 200-day average—remain overhead.\n• Ciovacco has raised cash and prefers patience over guessing. A confirmed recovery could offer ample time to participate; if support fails and deterioration deepens, cash provides room for further defense.\n• Overall, the video sees a market at a consequential crossroads: plausible bottoming process, but no all-clear and meaningful risk of more downside. The guidance is to stay flexible and await confirmation."
+    },
     {
       "date": "2026-12-12",
       "video_id": "jeSnjkCFok4",
@@ -464,15 +473,6 @@
       "sentiment": "VERY BULLISH",
       "reason": "All twelve charts — breadth, trend, credit, and gold — are constructive, the S&P 500 is at all-time highs, and the video concludes the present day is 'checking all of the bullish boxes' with breadth signaling the bull market broadens into 2026.",
       "summary": "• Twelve-chart holiday recap: the S&P 500 printed a new all-time high this week and breadth is broadening.\n• NASDAQ 100 advance/decline line stays constructive — nothing like January 2008 — and held up through every 2024-2025 scare.\n• NYSE up-minus-down volume broke out of a long consolidation in 2025, similar to the 2024 breakout, opening the door to broader sector participation in 2026.\n• CRB commodities vs S&P 500 kept falling without breaching its downtrend line — inflation did not become a showstopper as in 2021/early 2022.\n• Gold vs S&P 500 (monthly, back to 2002) is back at the 2006-2020 resistance region with stronger momentum than 2021-2024; a confident break above the 200-month MA would justify adding — better than 50/50 odds of adding in 2026, but measured.\n• The long-term gold ratio (quarterly, back to 1968) faces a thick cloud and a decades-old downtrend line — patience over overtrading.\n• NASDAQ 100 remains in a long-term uptrend, consolidating well above a rising 200-day MA — nothing like the 2022 rollover; monthly cloud checks all bullish boxes vs 2000 and 2008.\n• NDX/SPX is a healthy consolidation of a bullish breakout; a 2022-style failed breakout is the key risk to watch.\n• S&P 1500 composite completed all three steps of a probabilistic trend change (broke downtrend line, higher low, higher high) with 30/40/50-week MAs converging bullishly — the opposite of 2022.\n• NYSE new-highs-minus-new-lows cleared its key blue line after the tariff drawdown — the same bullish confirmation seen after the 2022 bottom."
-    },
-    {
-      "date": "2025-12-19",
-      "video_id": "OIckEXmqlIw",
-      "title": "Is It Time To Dump The Magnificent Seven?",
-      "url": "https://www.youtube.com/watch?v=OIckEXmqlIw",
-      "sentiment": "BULLISH",
-      "reason": "Charts and flow signals argue against dumping the Mag 7 — the MGK/RSP ratio just broke out of a W base to a new all-time high, rotation-to-493 narratives are contradicted by the charts, and historical signals show the market higher a year later in nearly every case — while acknowledging a rollover remains possible.",
-      "summary": "• Model scores after the Nov 17 down day showed no vulnerability to a major reversal; long-term trend strength still 100 — no damage to the secular bull.\n• MGK/RSP (Mag 7-heavy vs. equal weight) just broke out of a W base and printed a new all-time high in Q4 2025 — the opposite of the 2021 double-top that broke down bearishly in Q1 2022.\n• The ratio sits well above rising weekly moving averages with a strong-trend look; the 2020-2021 yellow/orange Trend Meter flags that preceded the 2022 peak are absent today.\n• RSP vs. MGK hasn't checked a single bullish cloud box — the 'dump the Mag 7, buy the 493' narrative is contradicted by the chart in front of them.\n• Rotation talk to banks/financials isn't backed either: XLF/XLK and RSP/XLK just made new all-time lows; equal weight and financials remain in long-term downtrends vs. tech.\n• Sentiment and flow signals are bullish: after similar setups XLK was higher a year later in most cases, hedge-fund-exposure signals were higher 100% of the time, and the high-beta signal showed a median +14.45%.\n• In a secular bull they'd rather do nothing and ride the long-term leaders than anticipate a rollover; a sustained break below 6650-6800 would change the calculus.\n• The AI story is a multi-year buildout (data centers are just the first layer, like electricity), supporting continued tech leadership."
     }
   ]
 }
