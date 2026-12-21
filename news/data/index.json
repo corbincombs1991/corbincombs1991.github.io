@@ -1,11 +1,367 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:01:40Z",
-  "last_successful_run": "2026-12-20T12:01:40Z",
+  "generated_at": "2026-12-21T12:01:45Z",
+  "last_successful_run": "2026-12-21T12:01:45Z",
   "timezone": "America/Indiana/Indianapolis",
   "schedule": "Daily at 7:00 AM Eastern",
-  "article_count": 2110,
+  "article_count": 2140,
   "latest": [
+    {
+      "id": "1ee751f657a0c8c4ad69edc4",
+      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "published_at": "2026-12-21T12:00:25Z",
+      "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "339251766dec0dc514848e66",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T11:55:17Z",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "6055157d4cefa543bd6b4f30",
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T11:21:05Z",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "6907129f9106a04347ad1560",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T10:22:56Z",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "e44f05706bc6a560b74a577d",
+      "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+      "published_at": "2026-12-21T10:00:00Z",
+      "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "bdae9939ffee5cdb70e3520c",
+      "title": "How Trump administration visa policy has led to a new wave of family separations",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
+      "published_at": "2026-12-21T10:00:00Z",
+      "summary": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse or children.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "b11ac26c1337dd1270f210c0",
+      "title": "A new generation of conservatives face an uncertain future after Trump",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+      "published_at": "2026-12-21T10:00:00Z",
+      "summary": "Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "9b47cd9bc6dc3fc9a1266f11",
+      "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
+      "published_at": "2026-12-21T10:00:00Z",
+      "summary": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "84b6d562d9421ff1e4317b78",
+      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+      "published_at": "2026-12-21T10:00:00Z",
+      "summary": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "1c1da34a3127064754f4cfa3",
+      "title": "Doomsday prepping is having a mainstream moment. Here's why",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+      "published_at": "2026-12-21T10:00:00Z",
+      "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "00eea360c21a7b147a7e38e8",
+      "title": "El Niño flooding raises a tough question: should communities move?",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6062399/el-nino-flooding-san-rafael",
+      "published_at": "2026-12-21T10:00:00Z",
+      "summary": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline development, even if that makes the housing shortage worse.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "32597749e512183717a5d029",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "published_at": "2026-12-21T09:47:28Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=50988234",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "c6dcc552771270a9db49480e",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T09:41:29Z",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "5ffcbe0ba20220aed2b04d14",
+      "title": "Epic Games Prohibits AI Models to Train on Their Content",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "published_at": "2026-12-21T09:38:13Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=50988148",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "965b4a0a426fcd683ea834b5",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "published_at": "2026-12-21T09:32:34Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=50988103",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "cda59aa5513af2394f6c13f6",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T09:28:34Z",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "da0d613b91a60770e71308a4",
+      "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+      "published_at": "2026-12-21T09:02:41Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=50987861",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "77d998b08e27569131173f95",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T07:25:04Z",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "5c275c6ece1da43f7a5c0712",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T06:24:40Z",
+      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "6e5d39d474bd6b09e149cf98",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T06:10:07Z",
+      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "69c95e4df81dab47c235eff8",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "published_at": "2026-12-21T03:14:44Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=50984976",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "560c2baaa0bed3a5cf72711f",
+      "title": "MIT IAP 2027",
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "published_at": "2026-12-21T02:36:01Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=50984568",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "07e44abd1b4fe77c222568d8",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "published_at": "2026-12-21T02:03:04Z",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+      "summary_kind": "source_excerpt",
+      "source_id": "verge",
+      "source": "The Verge",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "b387314fee1592b960c08651",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "published_at": "2026-12-21T01:59:29Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=50984249",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "afb2377f7f434d43d4fcadbd",
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "published_at": "2026-12-21T01:58:31Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=50984235",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "4e6206119ca855f2fc72df47",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "published_at": "2026-12-20T14:00:00Z",
+      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]",
+      "summary_kind": "source_excerpt",
+      "source_id": "verge",
+      "source": "The Verge",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "f10cdb5d9781640c6011515c",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "published_at": "2026-12-20T13:00:00Z",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]",
+      "summary_kind": "source_excerpt",
+      "source_id": "verge",
+      "source": "The Verge",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "c50df3ec948c9e90edf98f85",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "published_at": "2026-12-20T12:05:36Z",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+      "summary_kind": "source_excerpt",
+      "source_id": "ars",
+      "source": "Ars Technica",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
+    {
+      "id": "8eb530568dbecf8eab5cd348",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published_at": "2026-12-20T11:59:15Z",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "summary_kind": "source_excerpt",
+      "source_id": "verge",
+      "source": "The Verge",
+      "category": "Tech",
+      "first_seen_at": "2026-12-21T12:01:45Z"
+    },
     {
       "id": "f301033b92724c771deaec86",
       "title": "Jordan executes three men over deadly church shooting",
@@ -632,362 +988,13 @@
       "source": "The Verge",
       "category": "Tech",
       "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "d464d9e4f94d9f9a141c321c",
-      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-      "published_at": "2026-12-18T23:47:40Z",
-      "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
-      "summary_kind": "source_excerpt",
-      "source_id": "npr",
-      "source": "NPR",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "5a4aabd9d1c060c314d88bd4",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "published_at": "2026-12-18T23:23:02Z",
-      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "b57b68ee5697aa9b19bb75e9",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "published_at": "2026-12-18T23:17:24Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=50958822",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "a6e5a764e5dc6f4a235d5d4d",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "published_at": "2026-12-18T23:04:08Z",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "a24cd2b82a0086e6cd4019a9",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "published_at": "2026-12-18T22:55:08Z",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "459b9f1e320ff2ad340c5eb6",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "published_at": "2026-12-18T22:37:33Z",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "fe4cbae8cf994029532b2bec",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "published_at": "2026-12-18T21:59:31Z",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "2e4fa935b2851ec2a1231378",
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "published_at": "2026-12-18T21:06:44Z",
-      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "712927d025db74dd1f1b424a",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "published_at": "2026-12-18T20:48:59Z",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "a61e93944664ea591fadb2ce",
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "published_at": "2026-12-18T19:40:03Z",
-      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "667e456de529f2908b55cf75",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "published_at": "2026-12-18T19:01:12Z",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "8938ba185c47231cdbddd044",
-      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "published_at": "2026-12-18T18:41:54Z",
-      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "7006916e2d14286c238aae08",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "published_at": "2026-12-18T17:59:32Z",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "0b36b43c7ba8af461b738930",
-      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-      "published_at": "2026-12-18T17:45:32Z",
-      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-20T12:01:40Z"
-    },
-    {
-      "id": "1afaa5f070ef643bd4102b0b",
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "published_at": "2026-12-18T17:23:52Z",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-20T12:01:40Z"
-    },
-    {
-      "id": "fac4abea06e12d06f2c62063",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "published_at": "2026-12-18T17:00:22Z",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-20T12:01:40Z"
-    },
-    {
-      "id": "6ccbd78e87bbc27d93b79416",
-      "title": "Edible \"battery noodles\" used to power implants",
-      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-      "published_at": "2026-12-18T17:00:17Z",
-      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-20T12:01:40Z"
-    },
-    {
-      "id": "079f19b76519cc9c95f132f1",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "published_at": "2026-12-18T16:33:45Z",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-20T12:01:40Z"
-    },
-    {
-      "id": "5deaeedc4f145dbf66cdcd68",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "published_at": "2026-12-18T16:00:00Z",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "summary_kind": "source_excerpt",
-      "source_id": "google-ai",
-      "source": "Google AI",
-      "category": "AI",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "bd9f7436b623e6aad6159473",
-      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-      "published_at": "2026-12-18T15:53:15Z",
-      "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
-      "summary_kind": "source_excerpt",
-      "source_id": "npr",
-      "source": "NPR",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "32a938a4db501dbb2568c404",
-      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-      "published_at": "2026-12-18T15:52:14Z",
-      "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-      "summary_kind": "source_excerpt",
-      "source_id": "npr",
-      "source": "NPR",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "a06b89879a69ae479e6824a3",
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "published_at": "2026-12-18T15:47:52Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-20T12:01:40Z"
-    },
-    {
-      "id": "1b6b0a0033f4981ad617f8a9",
-      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-      "published_at": "2026-12-18T15:26:52Z",
-      "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
-      "summary_kind": "source_excerpt",
-      "source_id": "npr",
-      "source": "NPR",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "92bf8ea1facb9747b4885726",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "published_at": "2026-12-18T15:21:38Z",
-      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "78a985cb4048d1083dc3d036",
-      "title": "007 First Light is getting a sequel",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "published_at": "2026-12-18T15:18:04Z",
-      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "d2998be2b517b3404a60ba85",
-      "title": "The Snap Specs are a disaster",
-      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "published_at": "2026-12-18T14:39:32Z",
-      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "ecface114b8dc26f237b90d5",
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "published_at": "2026-12-18T14:21:39Z",
-      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "627410b1e7aac997f9b8360a",
-      "title": "Self-Host Weekly (18 December 2026)",
-      "url": "https://selfh.st/weekly/2026-12-18/",
-      "published_at": "2026-12-18T13:11:47Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "source_id": "selfhost",
-      "source": "selfh.st",
-      "category": "Homelab",
-      "first_seen_at": "2026-12-19T12:01:42Z"
-    },
-    {
-      "id": "e53cf84bf1adf7cdec04c24e",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T11:56:13Z",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-18T12:01:42Z"
     }
   ],
   "months": [
     {
       "month": "2026-12",
       "url": "archive/2026-12.json",
-      "count": 920
+      "count": 950
     },
     {
       "month": "2026-11",
@@ -1002,7 +1009,7 @@
       "category": "Tech",
       "url": "https://arstechnica.com/",
       "status": "ok",
-      "last_success_at": "2026-12-20T12:01:40Z"
+      "last_success_at": "2026-12-21T12:01:45Z"
     },
     {
       "id": "verge",
@@ -1010,7 +1017,7 @@
       "category": "Tech",
       "url": "https://www.theverge.com/",
       "status": "ok",
-      "last_success_at": "2026-12-20T12:01:40Z"
+      "last_success_at": "2026-12-21T12:01:45Z"
     },
     {
       "id": "hacker-news",
@@ -1018,7 +1025,7 @@
       "category": "Tech",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-20T12:01:40Z"
+      "last_success_at": "2026-12-21T12:01:45Z"
     },
     {
       "id": "hugging-face",
@@ -1026,7 +1033,7 @@
       "category": "AI",
       "url": "https://huggingface.co/blog",
       "status": "unchanged",
-      "last_success_at": "2026-12-20T12:01:40Z"
+      "last_success_at": "2026-12-21T12:01:45Z"
     },
     {
       "id": "google-ai",
@@ -1034,7 +1041,7 @@
       "category": "AI",
       "url": "https://blog.google/innovation-and-ai/technology/ai/",
       "status": "ok",
-      "last_success_at": "2026-12-20T12:01:40Z"
+      "last_success_at": "2026-12-21T12:01:45Z"
     },
     {
       "id": "selfhost",
@@ -1042,7 +1049,7 @@
       "category": "Homelab",
       "url": "https://selfh.st/",
       "status": "ok",
-      "last_success_at": "2026-12-20T12:01:40Z"
+      "last_success_at": "2026-12-21T12:01:45Z"
     },
     {
       "id": "bbc",
@@ -1050,7 +1057,7 @@
       "category": "Headlines",
       "url": "https://www.bbc.com/news/world",
       "status": "ok",
-      "last_success_at": "2026-12-20T12:01:40Z"
+      "last_success_at": "2026-12-21T12:01:45Z"
     },
     {
       "id": "npr",
@@ -1058,7 +1065,7 @@
       "category": "Headlines",
       "url": "https://www.npr.org/",
       "status": "ok",
-      "last_success_at": "2026-12-20T12:01:40Z"
+      "last_success_at": "2026-12-21T12:01:45Z"
     }
   ],
   "summary_method": "Short extracts from publisher feeds, up to 65 words. These are not AI-written summaries or independently verified reporting. Some feeds provide headlines only."
