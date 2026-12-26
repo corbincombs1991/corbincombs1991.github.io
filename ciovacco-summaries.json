@@ -1,11 +1,20 @@
 {
-  "generated": "2026-12-19T09:01:47-05:00",
-  "count": 69,
+  "generated": "2026-12-26T14:03:57-05:00",
+  "count": 70,
   "published": 52,
   "limit": 52,
   "channel": "Ciovacco Capital",
   "channel_url": "https://www.youtube.com/@ciovaccocapital",
   "summaries": [
+    {
+      "date": "2026-12-26",
+      "video_id": "BUvfzJpieBA",
+      "title": "Stocks: Another 2022? The Twelve Charts of Christmas",
+      "url": "https://www.youtube.com/watch?v=BUvfzJpieBA",
+      "sentiment": "BULLISH",
+      "reason": "The speaker sees broad, incremental improvement and evidence consistent with a continuing uptrend or bottoming process, while emphasizing substantial resistance and the possibility of failure. Cash redeployment remains deliberately measured pending confirmation.",
+      "summary": "• The S&P 500 has made four daily closes above a declining trend line, reclaimed key 50% and 61.8% retracement areas, and held a retest. It remains range-bound with overhead hurdles, so the speaker advocates measured—not aggressive—cash redeployment.\n• Price action improved despite worse-than-expected PCE inflation: SPY and QQQ reclaimed trend, moving-average, and anchored VWAP levels, while short-term momentum and buying-pressure bars strengthened.\n• Longer-term weekly charts still resemble a correction inside an uptrend more than the 2022 bear market: moving-average spacing remains constructive, QQQ has held near its rising 100-week average, and the VIX comparison differs from 2022.\n• Relative-strength and breadth evidence is mixed but stabilizing. AI/tech holdings remain above rising support, growth ratios have bounced, and cyclical/growth sectors recently outperformed defensives; high-yield bonds still face resistance.\n• Broad-market and Nvidia charts show potential support and early bottoming signals, but neither has cleared all important resistance. A stronger breakout would justify larger additions; renewed weakness would not yet rule out a bottoming process.\n• Overall, the charts support cautious optimism, not confirmation: keep an open mind about further recovery and failure, and let price action determine the pace of redeployment."
+    },
     {
       "date": "2026-12-19",
       "video_id": "PxXje5liDiM",
@@ -464,15 +473,6 @@
       "reason": "The demographically driven secular bull base case remains intact and 2025's risk-managed approach beat the S&P on a risk-adjusted basis, but the video's core lessons — large drawdowns are normal and no assumptions for 2026 — make it constructive yet hedged.",
       "summary": "• 2025 lesson: the S&P suffered a 21.35% intraday drawdown (Feb high to April low) — large drawdowns are a recurring feature, not anomalies, and markets don't always come back quickly.\n• Base case all year: a demographically driven secular bull market (millennials, Gen Z, boomer RMDs) that could last until 2035, so the strategy stayed fully invested when odds favored it.\n• Risk management worked: the model account raised 28.15% cash into the spring weakness (mitigation one), then redeployed incrementally; it beat the S&P (17%+ vs 16%) on a risk-adjusted basis.\n• The April 8, 2025 low held at logical reference points — anchored VWAP lines tied to the 2022 peak/bottom, 50% retracements, 200-day MAs — backed by extreme pessimism and VIX spikes, enabling the major-low call.\n• Foreign stocks: still below a downward-sloping 200-week MA vs the S&P and checking 4 of 5 bearish cloud boxes — no trend flip yet, though improvement warrants an open mind for 2026 adds.\n• Gold: owned all year with strong results; the 200-week MA has turned up and trend strength is the best since 2013, but the long-term downtrend vs the S&P holds — odds favor adding, but don't jump the gun.\n• Leadership stayed with primary trends after the tariff scare: semis and tech outperformed foreign stocks from the April low.\n• Conclusion: enter 2026 making no assumptions about the secular trend or leadership; use the weight of the evidence with a flexible, unbiased, open mind.",
       "url": "https://www.youtube.com/watch?v=jQN2S8E2JmU"
-    },
-    {
-      "date": "2025-12-26",
-      "video_id": "S35sJJRtcY0",
-      "title": "The Twelve Charts of Christmas",
-      "url": "https://www.youtube.com/watch?v=S35sJJRtcY0",
-      "sentiment": "VERY BULLISH",
-      "reason": "All twelve charts — breadth, trend, credit, and gold — are constructive, the S&P 500 is at all-time highs, and the video concludes the present day is 'checking all of the bullish boxes' with breadth signaling the bull market broadens into 2026.",
-      "summary": "• Twelve-chart holiday recap: the S&P 500 printed a new all-time high this week and breadth is broadening.\n• NASDAQ 100 advance/decline line stays constructive — nothing like January 2008 — and held up through every 2024-2025 scare.\n• NYSE up-minus-down volume broke out of a long consolidation in 2025, similar to the 2024 breakout, opening the door to broader sector participation in 2026.\n• CRB commodities vs S&P 500 kept falling without breaching its downtrend line — inflation did not become a showstopper as in 2021/early 2022.\n• Gold vs S&P 500 (monthly, back to 2002) is back at the 2006-2020 resistance region with stronger momentum than 2021-2024; a confident break above the 200-month MA would justify adding — better than 50/50 odds of adding in 2026, but measured.\n• The long-term gold ratio (quarterly, back to 1968) faces a thick cloud and a decades-old downtrend line — patience over overtrading.\n• NASDAQ 100 remains in a long-term uptrend, consolidating well above a rising 200-day MA — nothing like the 2022 rollover; monthly cloud checks all bullish boxes vs 2000 and 2008.\n• NDX/SPX is a healthy consolidation of a bullish breakout; a 2022-style failed breakout is the key risk to watch.\n• S&P 1500 composite completed all three steps of a probabilistic trend change (broke downtrend line, higher low, higher high) with 30/40/50-week MAs converging bullishly — the opposite of 2022.\n• NYSE new-highs-minus-new-lows cleared its key blue line after the tariff drawdown — the same bullish confirmation seen after the 2022 bottom."
     }
   ]
 }
