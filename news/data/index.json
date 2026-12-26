@@ -1,11 +1,319 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T12:02:37Z",
-  "last_successful_run": "2026-12-25T12:02:37Z",
+  "generated_at": "2026-12-26T12:00:42Z",
+  "last_successful_run": "2026-12-26T12:00:42Z",
   "timezone": "America/Indiana/Indianapolis",
   "schedule": "Daily at 7:00 AM Eastern",
-  "article_count": 2302,
+  "article_count": 2327,
   "latest": [
+    {
+      "id": "f98fbbff60837ffc859386a2",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "published_at": "2026-12-26T11:32:03Z",
+      "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "9f720383a54a8f734e10c187",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "published_at": "2026-12-26T11:10:31Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51059804",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "ee52b32892d2027c53e93866",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "published_at": "2026-12-26T10:26:18Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51059526",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "e31c16d9199527e89ff0ece5",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+      "published_at": "2026-12-26T10:00:00Z",
+      "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "db14813486dc01582cc84cc4",
+      "title": "Ahead of 2028, Vance navigates the VP trap",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+      "published_at": "2026-12-26T10:00:00Z",
+      "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "1a50a51f4c0107d9313bfe04",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T09:35:19Z",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "562ca3a03a8d79188a248aab",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "published_at": "2026-12-26T09:09:57Z",
+      "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "fa9a80dae9c5fcbde55b15d7",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T08:34:20Z",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "59b51fad02ca6d227a74cd8a",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T07:05:51Z",
+      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "87f472c10386e8c2b6ac1829",
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "published_at": "2026-12-26T07:02:46Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51058253",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "66eb8a957501e37f84a1b42a",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "published_at": "2026-12-26T06:49:32Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51058181",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "794f4ee0a2f5a8f2d440a150",
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "published_at": "2026-12-26T06:32:15Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51058093",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "9b74696003489a3aa48dd877",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "published_at": "2026-12-26T06:21:09Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51058031",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "46fd93d8e7105cd8c395a23d",
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T05:23:39Z",
+      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "cfb81bea2bb9a5d50327a0d4",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T05:10:00Z",
+      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "f87ae7335213cf90d98eef1e",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T03:50:18Z",
+      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "b4b7d56e693152fe12273a9d",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T02:46:24Z",
+      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "92dea106c2c88469694618b5",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "published_at": "2026-12-26T01:53:14Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51056331",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "7958a00f0c77dfecf7438c0d",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "published_at": "2026-12-26T00:39:14Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51055742",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "f5fa2aa9b96c82e1d574010e",
+      "title": "Faith leaders warn AI personhood would harm society",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "published_at": "2026-12-25T22:23:20Z",
+      "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "1c664f2b5312d48287ef75a7",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T21:15:05Z",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "528e6321fbd2add0c164b2a5",
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+      "published_at": "2026-12-25T18:50:32Z",
+      "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "59a668fe52aa3d0f63efb6af",
+      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+      "published_at": "2026-12-25T17:33:44Z",
+      "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "2cd0c62e6691e64f4ad087c6",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "published_at": "2026-12-25T13:00:00Z",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "summary_kind": "source_excerpt",
+      "source_id": "verge",
+      "source": "The Verge",
+      "category": "Tech",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
+    {
+      "id": "b7109aef09426246c25809cc",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "published_at": "2026-12-25T12:21:37Z",
+      "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-26T12:00:42Z"
+    },
     {
       "id": "ffe6db58d84e6bd30132a7a4",
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -679,315 +987,13 @@
       "source": "Hacker News",
       "category": "Tech",
       "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "0c7f325dee91daf9303a2c35",
-      "title": "Derek Lowe: A Clinical Trial Nightmare",
-      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-      "published_at": "2026-12-24T07:18:00Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=51034426",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "31129c471b86af14dbc2383b",
-      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-      "published_at": "2026-12-24T07:01:01Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=51034329",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "8b29a8cb9400fba08d1285b7",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T04:50:47Z",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "5d88da0edeedf95f3375c9cd",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T04:06:39Z",
-      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "32b34391a61465e3f879973c",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T03:38:18Z",
-      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "e0e4f03e113c347b5d9c9a52",
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T03:20:17Z",
-      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "d4103f1083f655b70151ca68",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T23:54:02Z",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "75f7637f734c045432474c3b",
-      "title": "In Memoriam: Clint Eastwood",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "published_at": "2026-12-23T23:10:59Z",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "6578fc459ec331d77c6e64b8",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "published_at": "2026-12-23T21:40:44Z",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "b1ced047a1e26a5c7919ebd3",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "published_at": "2026-12-23T21:09:22Z",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "48aa3a61bb19605f0800b81e",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "published_at": "2026-12-23T21:00:50Z",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "00c25e07155cb8e23e8d601a",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "published_at": "2026-12-23T19:00:10Z",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "bbd694cad8aed0be2df8eb54",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "published_at": "2026-12-23T18:47:35Z",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "0c03e5f7c0aca42bceb1201d",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "published_at": "2026-12-23T18:30:32Z",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "a7021bb8f8f2d65bc569afdc",
-      "title": "Hundreds of papers include randomly generated data",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "published_at": "2026-12-23T17:50:51Z",
-      "summary": "Only a subset of cases present the random data as genuine, though.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "f3dfeb78785951eb6d0c7e08",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "published_at": "2026-12-23T17:22:03Z",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "6cb7df4943869e6cd0807223",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "published_at": "2026-12-23T17:20:38Z",
-      "summary": "Users can opt out of recommendations.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "6a6763d36c90f7bdcfb74c8a",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "published_at": "2026-12-23T16:46:55Z",
-      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "80a48f888933360da5d01272",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "published_at": "2026-12-23T16:07:21Z",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "427fda9871f4f408903be60d",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "published_at": "2026-12-23T16:01:07Z",
-      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "aab4d1f5e380426b900a50c3",
-      "title": "2026, shipped",
-      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "published_at": "2026-12-23T16:00:00Z",
-      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in October […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-24T12:01:31Z"
-    },
-    {
-      "id": "de5f740acac3ef3d725765f0",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "published_at": "2026-12-23T15:34:47Z",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "c7b994af807178ba0fffe025",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "published_at": "2026-12-23T15:30:14Z",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "a207e584566699e83c3cd417",
-      "title": "Slate starts truck production, says deliveries will start in 2026",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "published_at": "2026-12-23T14:41:35Z",
-      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "6b157c7757c3d78cfa8cb493",
-      "title": "No human in the loop",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "published_at": "2026-12-23T12:00:00Z",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-23T12:02:35Z"
     }
   ],
   "months": [
     {
       "month": "2026-12",
       "url": "archive/2026-12.json",
-      "count": 1112
+      "count": 1137
     },
     {
       "month": "2026-11",
@@ -1001,8 +1007,8 @@
       "name": "Ars Technica",
       "category": "Tech",
       "url": "https://arstechnica.com/",
-      "status": "ok",
-      "last_success_at": "2026-12-25T12:02:37Z"
+      "status": "unchanged",
+      "last_success_at": "2026-12-26T12:00:42Z"
     },
     {
       "id": "verge",
@@ -1010,7 +1016,7 @@
       "category": "Tech",
       "url": "https://www.theverge.com/",
       "status": "ok",
-      "last_success_at": "2026-12-25T12:02:37Z"
+      "last_success_at": "2026-12-26T12:00:42Z"
     },
     {
       "id": "hacker-news",
@@ -1018,7 +1024,7 @@
       "category": "Tech",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-25T12:02:37Z"
+      "last_success_at": "2026-12-26T12:00:42Z"
     },
     {
       "id": "hugging-face",
@@ -1026,7 +1032,7 @@
       "category": "AI",
       "url": "https://huggingface.co/blog",
       "status": "unchanged",
-      "last_success_at": "2026-12-25T12:02:37Z"
+      "last_success_at": "2026-12-26T12:00:42Z"
     },
     {
       "id": "google-ai",
@@ -1034,7 +1040,7 @@
       "category": "AI",
       "url": "https://blog.google/innovation-and-ai/technology/ai/",
       "status": "ok",
-      "last_success_at": "2026-12-25T12:02:37Z"
+      "last_success_at": "2026-12-26T12:00:42Z"
     },
     {
       "id": "selfhost",
@@ -1042,7 +1048,7 @@
       "category": "Homelab",
       "url": "https://selfh.st/",
       "status": "ok",
-      "last_success_at": "2026-12-25T12:02:37Z"
+      "last_success_at": "2026-12-26T12:00:42Z"
     },
     {
       "id": "bbc",
@@ -1050,7 +1056,7 @@
       "category": "Headlines",
       "url": "https://www.bbc.com/news/world",
       "status": "ok",
-      "last_success_at": "2026-12-25T12:02:37Z"
+      "last_success_at": "2026-12-26T12:00:42Z"
     },
     {
       "id": "npr",
@@ -1058,7 +1064,7 @@
       "category": "Headlines",
       "url": "https://www.npr.org/",
       "status": "ok",
-      "last_success_at": "2026-12-25T12:02:37Z"
+      "last_success_at": "2026-12-26T12:00:42Z"
     }
   ],
   "summary_method": "Short extracts from publisher feeds, up to 65 words. These are not AI-written summaries or independently verified reporting. Some feeds provide headlines only."
