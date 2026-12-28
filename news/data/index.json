@@ -1,11 +1,331 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:01:40Z",
-  "last_successful_run": "2026-12-27T12:01:40Z",
+  "generated_at": "2026-12-28T12:00:42Z",
+  "last_successful_run": "2026-12-28T12:00:42Z",
   "timezone": "America/Indiana/Indianapolis",
   "schedule": "Daily at 7:00 AM Eastern",
-  "article_count": 2354,
+  "article_count": 2382,
   "latest": [
+    {
+      "id": "4b3bf4347b8fd6feb65ee8e4",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T11:41:32Z",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "e6b09a79cac3462a6d4fbf8a",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "published_at": "2026-12-28T11:09:37Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51085572",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "e50871d5f76e8d03375f83b7",
+      "title": "Remembering the actors, writers and artists we lost in 2026",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+      "published_at": "2026-12-28T11:00:00Z",
+      "summary": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "86927aa3d9988afa95901f4a",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T10:58:53Z",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "c21c18db1d4e8babff6979a9",
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "published_at": "2026-12-28T10:49:57Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51085372",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "7b9463bef00ae5ffee6f3784",
+      "title": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "published_at": "2026-12-28T10:30:31Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51085152",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "a2ab4ac9f59e50ed49123288",
+      "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
+      "published_at": "2026-12-28T10:00:00Z",
+      "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "8bdb109ecf91b3db6dd85a62",
+      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+      "published_at": "2026-12-28T10:00:00Z",
+      "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "52381271803383dc46695abe",
+      "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+      "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+      "published_at": "2026-12-28T10:00:00Z",
+      "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "30796b4956a067e692893e25",
+      "title": "How botched executions and a firing squad defined the death penalty in 2026",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
+      "published_at": "2026-12-28T10:00:00Z",
+      "summary": "Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "14d0afad1f4b5174c1dc2488",
+      "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+      "published_at": "2026-12-28T10:00:00Z",
+      "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "236efb2088181a52d04ba0a5",
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+      "published_at": "2026-12-28T09:49:54Z",
+      "summary": "President Trump says the U.S. launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "3e32b5646a69330d017673ef",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T09:35:35Z",
+      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "b580a9f98d168fc644524025",
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "published_at": "2026-12-28T09:21:31Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51084462",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "b445bdb5d14d54e6255cdb16",
+      "title": "The Fault Lines Under the AI Boom",
+      "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+      "published_at": "2026-12-28T09:15:47Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51084404",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "6b62001479d20f910f44e1a1",
+      "title": "U.S. Has Launched Military Strike on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "published_at": "2026-12-28T09:09:05Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51084326",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "cc95ff06eb05a098bfce6028",
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "published_at": "2026-12-28T08:42:48Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51084032",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "0393a32ae1c1fcead1dff589",
+      "title": "Playing Chess with Astra and Fable",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "published_at": "2026-12-28T08:31:20Z",
+      "summary": "",
+      "summary_kind": "headline_only",
+      "discussion_url": "https://news.ycombinator.com/item?id=51083908",
+      "source_id": "hacker-news",
+      "source": "Hacker News",
+      "category": "Tech",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "6263e927d1d273a53b76326f",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T08:29:23Z",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "99911ea666d5c74e73e52f11",
+      "title": "Trump says U.S. launched 'precision strike' against Cuba",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+      "published_at": "2026-12-28T08:20:42Z",
+      "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+      "summary_kind": "source_excerpt",
+      "source_id": "npr",
+      "source": "NPR",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "4dce5960e0102786f92ad126",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T07:15:27Z",
+      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "c324f4808337d4d9c29178a6",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T03:37:58Z",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "3f73da3aab01ebd2a4c3a2f8",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T03:10:33Z",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "95e5a8ce6988ea7e92b0be2e",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T01:13:42Z",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "summary_kind": "source_excerpt",
+      "source_id": "bbc",
+      "source": "BBC World",
+      "category": "Headlines",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "7a33fa1f0d31b7bfc38923f0",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "published_at": "2026-12-27T14:00:00Z",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+      "summary_kind": "source_excerpt",
+      "source_id": "verge",
+      "source": "The Verge",
+      "category": "Tech",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
+    {
+      "id": "8f6a8caeaae5522c12712144",
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "published_at": "2026-12-27T12:00:00Z",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+      "summary_kind": "source_excerpt",
+      "source_id": "verge",
+      "source": "The Verge",
+      "category": "Tech",
+      "first_seen_at": "2026-12-28T12:00:42Z"
+    },
     {
       "id": "dc60ce0ef1482f89d3dc4c13",
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
@@ -669,333 +989,13 @@
       "source": "The Verge",
       "category": "Tech",
       "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "aeddd72761b5896285c82bcd",
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "url": "https://yle.fi/a/74-20264001",
-      "published_at": "2026-12-25T11:44:04Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=51048515",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "5342842e274e1eb22fe92127",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "published_at": "2026-12-25T11:00:28Z",
-      "summary": "This holiday season, give the gift of repairability.",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "c5ca58721e913873570489ad",
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "published_at": "2026-12-25T10:56:42Z",
-      "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-      "summary_kind": "source_excerpt",
-      "source_id": "npr",
-      "source": "NPR",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "8df139e138551d28c5a60acb",
-      "title": "How 'love thy neighbor' became a political rallying cry",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-      "published_at": "2026-12-25T10:00:00Z",
-      "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
-      "summary_kind": "source_excerpt",
-      "source_id": "npr",
-      "source": "NPR",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "523362927da6fdee61e86e50",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T09:57:25Z",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "d9695ff70073076f9d88ce71",
-      "title": "Morning news brief",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-      "published_at": "2026-12-25T09:47:36Z",
-      "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
-      "summary_kind": "source_excerpt",
-      "source_id": "npr",
-      "source": "NPR",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "3976d74d075e6c1154a26dd3",
-      "title": "CollectWise (YC F24) Is Hiring",
-      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "published_at": "2026-12-25T07:01:20Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=51046929",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "c807c782fbf9251deaea763f",
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
-      "published_at": "2026-12-25T06:44:12Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=51046821",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "e3f52e11353f5e7713ca26ce",
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
-      "published_at": "2026-12-25T05:54:30Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=51046539",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "1de0b9dfff513ac73812ffba",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "published_at": "2026-12-25T05:34:38Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=51046440",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "9d38f29053405769af05a13f",
-      "title": "California encourages Colorado River states to follow its lead",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-      "published_at": "2026-12-25T05:01:00Z",
-      "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
-      "summary_kind": "source_excerpt",
-      "source_id": "npr",
-      "source": "NPR",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "7d021e0de0500dd79e81a265",
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "published_at": "2026-12-25T04:43:34Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=51046210",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "5670ce612513c59a798b4b8f",
-      "title": "Anacron was backdoored, what now",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "published_at": "2026-12-25T03:05:17Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=51045657",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "c6ce3d5b87104ca19f97e452",
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "published_at": "2026-12-25T02:58:54Z",
-      "summary": "",
-      "summary_kind": "headline_only",
-      "discussion_url": "https://news.ycombinator.com/item?id=51045612",
-      "source_id": "hacker-news",
-      "source": "Hacker News",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "63d119cc4b0c11c8ae71fed6",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T01:21:15Z",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "4a003715848de2c567896ec0",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T00:22:28Z",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "dda00d0cfad5eb95984e7605",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T22:55:49Z",
-      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "f361be3d2753d0445037cbae",
-      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-      "published_at": "2026-12-24T21:27:24Z",
-      "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-      "summary_kind": "source_excerpt",
-      "source_id": "npr",
-      "source": "NPR",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "33e154471c26a3fbc6cbe44a",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T20:56:02Z",
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "b95846e706c2f61ad0f4fbd4",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T20:54:43Z",
-      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "93bbc32f5d40645ebdeb457c",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T19:53:56Z",
-      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "db27a34b7d21fe4f4de88496",
-      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-      "published_at": "2026-12-24T19:39:49Z",
-      "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-      "summary_kind": "source_excerpt",
-      "source_id": "npr",
-      "source": "NPR",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "9032cdad9c8c5d24574c33a1",
-      "title": "Why talk of US military action against Cuba is growing",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T19:30:36Z",
-      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "summary_kind": "source_excerpt",
-      "source_id": "bbc",
-      "source": "BBC World",
-      "category": "Headlines",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "de8b1ed54f509748d66167c6",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "published_at": "2026-12-24T18:44:38Z",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "summary_kind": "source_excerpt",
-      "source_id": "ars",
-      "source": "Ars Technica",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "3a72219d3dbc15acd3c950e2",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "published_at": "2026-12-24T18:00:00Z",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
-    },
-    {
-      "id": "15b896cc3ae5bac42eeff26b",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "published_at": "2026-12-24T15:30:00Z",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
-      "summary_kind": "source_excerpt",
-      "source_id": "verge",
-      "source": "The Verge",
-      "category": "Tech",
-      "first_seen_at": "2026-12-25T12:02:37Z"
     }
   ],
   "months": [
     {
       "month": "2026-12",
       "url": "archive/2026-12.json",
-      "count": 1164
+      "count": 1192
     },
     {
       "month": "2026-11",
@@ -1009,8 +1009,8 @@
       "name": "Ars Technica",
       "category": "Tech",
       "url": "https://arstechnica.com/",
-      "status": "unchanged",
-      "last_success_at": "2026-12-27T12:01:40Z"
+      "status": "ok",
+      "last_success_at": "2026-12-28T12:00:42Z"
     },
     {
       "id": "verge",
@@ -1018,7 +1018,7 @@
       "category": "Tech",
       "url": "https://www.theverge.com/",
       "status": "ok",
-      "last_success_at": "2026-12-27T12:01:40Z"
+      "last_success_at": "2026-12-28T12:00:42Z"
     },
     {
       "id": "hacker-news",
@@ -1026,7 +1026,7 @@
       "category": "Tech",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-27T12:01:40Z"
+      "last_success_at": "2026-12-28T12:00:42Z"
     },
     {
       "id": "hugging-face",
@@ -1034,7 +1034,7 @@
       "category": "AI",
       "url": "https://huggingface.co/blog",
       "status": "unchanged",
-      "last_success_at": "2026-12-27T12:01:40Z"
+      "last_success_at": "2026-12-28T12:00:42Z"
     },
     {
       "id": "google-ai",
@@ -1042,7 +1042,7 @@
       "category": "AI",
       "url": "https://blog.google/innovation-and-ai/technology/ai/",
       "status": "ok",
-      "last_success_at": "2026-12-27T12:01:40Z"
+      "last_success_at": "2026-12-28T12:00:42Z"
     },
     {
       "id": "selfhost",
@@ -1050,7 +1050,7 @@
       "category": "Homelab",
       "url": "https://selfh.st/",
       "status": "ok",
-      "last_success_at": "2026-12-27T12:01:40Z"
+      "last_success_at": "2026-12-28T12:00:42Z"
     },
     {
       "id": "bbc",
@@ -1058,7 +1058,7 @@
       "category": "Headlines",
       "url": "https://www.bbc.com/news/world",
       "status": "ok",
-      "last_success_at": "2026-12-27T12:01:40Z"
+      "last_success_at": "2026-12-28T12:00:42Z"
     },
     {
       "id": "npr",
@@ -1066,7 +1066,7 @@
       "category": "Headlines",
       "url": "https://www.npr.org/",
       "status": "ok",
-      "last_success_at": "2026-12-27T12:01:40Z"
+      "last_success_at": "2026-12-28T12:00:42Z"
     }
   ],
   "summary_method": "Short extracts from publisher feeds, up to 65 words. These are not AI-written summaries or independently verified reporting. Some feeds provide headlines only."
