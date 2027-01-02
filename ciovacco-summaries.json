@@ -1,11 +1,20 @@
 {
-  "generated": "2026-12-26T14:03:57-05:00",
-  "count": 70,
+  "generated": "2027-01-02T09:00:23-05:00",
+  "count": 71,
   "published": 52,
   "limit": 52,
   "channel": "Ciovacco Capital",
   "channel_url": "https://www.youtube.com/@ciovaccocapital",
   "summaries": [
+    {
+      "date": "2027-01-02",
+      "video_id": "-6Xnk0Hd3X8",
+      "title": "What’s The Bigger Risk In 2027: Holding Stocks Or Raising Cash?",
+      "url": "https://www.youtube.com/watch?v=-6Xnk0Hd3X8",
+      "sentiment": "NEUTRAL",
+      "reason": "The long-term evidence still favors a secular bull market, making large cash moves potentially costly, but damaged short- and intermediate-term charts and unresolved downside risk warrant caution and a measured, flexible stance.",
+      "summary": "• The S&P 500 ended 2026 down 11.84% from its peak, near chart inflection points; the presenter says outcomes over the next 30–90 days could diverge sharply.\n• Long-term charts remain above rising 200-week and 20-month moving averages and look unlike major secular bear transitions, supporting a base case of an ongoing secular bull.\n• In 11 historical drawdowns within secular bull markets, defensive moves often lagged buy-and-hold over five years; taking cash still sometimes helped, functioning as insurance against severe declines.\n• In stagnation and bear-market periods, the balance shifts: historic losses of roughly 45–89% show why buy-and-hold can become extremely difficult and defense can be valuable.\n• The present profile is stronger than comparable points in 1973–74, the dot-com bust, and the financial crisis, but short- and intermediate-term damage and weak follow-through keep the market vulnerable.\n• Growth and technology ETFs have reclaimed or held important moving averages, while QQQ has mixed signals; holding above roughly 636 would be constructive, but a failed breakout remains possible.\n• The conclusion is to avoid both panic-selling and complacency: stay measured, monitor whether long-term evidence deteriorates, and adapt as new data clarifies whether this is a correction or a deeper bear market."
+    },
     {
       "date": "2026-12-26",
       "video_id": "BUvfzJpieBA",
@@ -464,15 +473,6 @@
       "sentiment": "BULLISH",
       "reason": "No compelling trend evidence to underweight tech: semis, QQQ/SPY and VGT sit at all-time highs with large-cap growth leadership intact, while rotation candidates (XLF/XLI/RSP) remain in downtrends — the conclusion is 'stay with the bull,' tempered by acknowledgement that several leadership trends could be in jeopardy.",
       "summary": "Allocation review across 388 ETFs: the answer to underweighting tech is no — no compelling trend evidence to rotate out of XLK.\n• Large-cap growth vs. S&P (Russell Top 200 Growth/SPY) still trends lower-left to upper-right, making a new all-time high in late 2025 above breakout levels and rising AWAP lines.\n• Semis (SMH/SPY) hover at an all-time high — 'very difficult to think of tech being in trouble' with semis this healthy; the ITA/semis downtrend argues against dumping SMH for ITA.\n• QQQ/SPY and VGT/SPY made new all-time highs after ~5 years of basing; recent tech underperformance is mild, with support below, and not alarming.\n• No trend case for overweighting XLF/XLI: KBWB/SPY, XLI/XLK and RSP/XLK sit in downtrends or near all-time lows; XLF/XLK would first need to clear a downtrend line dating to 2020.\n• Fed cut odds collapsed from ~11% to ~3-5% after Friday's NFP — weakening the broadening-out case for small caps and financials; tech performed well intraday.\n• Rotation candidates are only 'small additions': EUFN made a new high but is a lower high vs. SPYG; ITA defense looks constructive; gold/miners (GDX/GLD/SLV/XME) show subtle bullish shifts but remain below key levels.\n• Broad foreign stocks (ACWX/SPY) stay in a downtrend with a new all-time low — no broad international leadership yet.\n• Conclusion: 'if you can't convince yourself to make a change, do nothing, trade less, and stay with the bull' — the bull market isn't on the ropes, though several leadership trends are potentially in jeopardy."
-    },
-    {
-      "date": "2026-01-03",
-      "video_id": "jQN2S8E2JmU",
-      "title": "2025 Stock Market Lessons For Navigating 2026",
-      "sentiment": "BULLISH",
-      "reason": "The demographically driven secular bull base case remains intact and 2025's risk-managed approach beat the S&P on a risk-adjusted basis, but the video's core lessons — large drawdowns are normal and no assumptions for 2026 — make it constructive yet hedged.",
-      "summary": "• 2025 lesson: the S&P suffered a 21.35% intraday drawdown (Feb high to April low) — large drawdowns are a recurring feature, not anomalies, and markets don't always come back quickly.\n• Base case all year: a demographically driven secular bull market (millennials, Gen Z, boomer RMDs) that could last until 2035, so the strategy stayed fully invested when odds favored it.\n• Risk management worked: the model account raised 28.15% cash into the spring weakness (mitigation one), then redeployed incrementally; it beat the S&P (17%+ vs 16%) on a risk-adjusted basis.\n• The April 8, 2025 low held at logical reference points — anchored VWAP lines tied to the 2022 peak/bottom, 50% retracements, 200-day MAs — backed by extreme pessimism and VIX spikes, enabling the major-low call.\n• Foreign stocks: still below a downward-sloping 200-week MA vs the S&P and checking 4 of 5 bearish cloud boxes — no trend flip yet, though improvement warrants an open mind for 2026 adds.\n• Gold: owned all year with strong results; the 200-week MA has turned up and trend strength is the best since 2013, but the long-term downtrend vs the S&P holds — odds favor adding, but don't jump the gun.\n• Leadership stayed with primary trends after the tariff scare: semis and tech outperformed foreign stocks from the April low.\n• Conclusion: enter 2026 making no assumptions about the secular trend or leadership; use the weight of the evidence with a flexible, unbiased, open mind.",
-      "url": "https://www.youtube.com/watch?v=jQN2S8E2JmU"
     }
   ]
 }
